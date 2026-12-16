@@ -104,11 +104,11 @@ I'm interested in how things work, how they're built, and how small ideas become
 ## Recent projects
 
 <!-- AUTO-UPDATE:START -->
-- [karthikm-ux](https://github.com/karthikm-ux/karthikm-ux) — My GitHub profile and projects · Updated 2026-12-15
-- [Kaagaz](https://github.com/karthikm-ux/Kaagaz) — Zero-knowledge, browser-based cloud printing on AWS. Client-side AES-256-GCM encryption, ephemeral ECDH QR pairing, forensic watermarking, and instant auto-shredding — print sensitive documents anywhere without leaving a digital trace. · Updated 2026-12-15
+- [karthikm-ux](https://github.com/karthikm-ux/karthikm-ux) — My GitHub profile and projects · Updated 2026-12-16
 - [DevFind](https://github.com/karthikm-ux/DevFind) · Updated 2026-11-24
 - [Manifest](https://github.com/karthikm-ux/Manifest) · Updated 2026-11-24
 - [Findora](https://github.com/karthikm-ux/Findora) · Updated 2026-10-22
+- [Synode](https://github.com/karthikm-ux/Synode) · Updated 2026-07-26
 <!-- AUTO-UPDATE:END -->
 
 <sub>Last updated: <!-- LAST-UPDATED -->2026-12-16<!-- /LAST-UPDATED --></sub>
