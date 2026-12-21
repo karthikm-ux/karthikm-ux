@@ -104,14 +104,14 @@ I'm interested in how things work, how they're built, and how small ideas become
 ## Recent projects
 
 <!-- AUTO-UPDATE:START -->
+- [karthikm-ux](https://github.com/karthikm-ux/karthikm-ux) — My GitHub profile and projects · Updated 2026-12-21
 - [ZeroTray](https://github.com/karthikm-ux/ZeroTray) — Print sensitive documents away from home without handing over permanent copies. BlindPress prepares and encrypts your files right in the browser, delivers them to a locked-down desktop terminal that blocks screenshots and PDF printers, and clears the data as soon as the page is printed. · Updated 2026-12-20
-- [karthikm-ux](https://github.com/karthikm-ux/karthikm-ux) — My GitHub profile and projects · Updated 2026-12-20
 - [DevFind](https://github.com/karthikm-ux/DevFind) · Updated 2026-11-24
 - [Manifest](https://github.com/karthikm-ux/Manifest) · Updated 2026-11-24
 - [Findora](https://github.com/karthikm-ux/Findora) · Updated 2026-10-22
 <!-- AUTO-UPDATE:END -->
 
-<sub>Last updated: <!-- LAST-UPDATED -->2026-12-20<!-- /LAST-UPDATED --></sub>
+<sub>Last updated: <!-- LAST-UPDATED -->2026-12-21<!-- /LAST-UPDATED --></sub>
 
 ---
 
